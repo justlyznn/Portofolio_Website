@@ -1,6 +1,6 @@
 import React, { useCallback } from 'react';
 import { BrowserRouter as Router, Routes, Route, NavLink } from 'react-router-dom';
-import Particles from "react-tsparticles";
+import Particles from "@tsparticles/react";
 import { loadFull } from "tsparticles";
 import Hero from './components/Hero';
 import Projects from './components/Projects';
