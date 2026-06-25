@@ -9,28 +9,32 @@ const projects = [
     category: 'NLP & LLM',
     tech: 'LangChain, FastAPI, Supabase',
     link: 'https://huggingface.co/spaces/adityaulil/Enterprice_RAG_Assistant',
-    image: '/Enterprise RAG Customer Support.png'
+    image: '/Enterprise RAG Customer Support.png',
+    description: 'Asisten virtual pintar untuk customer service yang bisa menjawab pertanyaan secara otomatis berdasarkan dokumen internal perusahaan.'
   },
   {
     title: 'Tourism Sentiment Analyzer',
     category: 'Natural Language Processing',
     tech: 'IndoBERT, FastAPI, Streamlit',
     link: 'https://sentimentsearchkarimunjawa.streamlit.app/',
-    image: '/Tourism Sentiment Analyzer.png'
+    image: '/Tourism Sentiment Analyzer.png',
+    description: 'Aplikasi yang menganalisis opini wisatawan secara otomatis dari ulasan teks untuk mengetahui kepuasan pelanggan.'
   },
   {
     title: 'Multivariate Gold Price Forecaster',
     category: 'Time Series & Deep Learning',
     tech: 'LSTM, Pandas, Streamlit',
     link: 'https://multivariategoldforecasting.streamlit.app/',
-    image: '/Multivariate Gold Price Forecaster.png'
+    image: '/Multivariate Gold Price Forecaster.png',
+    description: 'Sistem kecerdasan buatan untuk memprediksi pergerakan harga emas di masa depan berdasarkan berbagai faktor data historis.'
   },
   {
     title: 'TrainPulse HR Analytics Platform',
     category: 'Machine Learning',
     tech: 'Random Forest, Scikit-Learn',
     link: 'https://trainpulse.streamlit.app/',
-    image: '/TrainPulse HR Analytics Platform.png'
+    image: '/TrainPulse HR Analytics Platform.png',
+    description: 'Platform analisis data karyawan untuk menemukan pola dan tren SDM, membantu perusahaan mengambil keputusan yang lebih baik.'
   }
 ];
 
@@ -83,6 +87,9 @@ const Projects = () => {
               </a>
               <div className="project-info">
                 <h3 className="project-title">{project.title}</h3>
+                <p className="project-description" style={{ fontSize: '0.9rem', color: '#666', marginBottom: '1rem', lineHeight: '1.5' }}>
+                  {project.description}
+                </p>
                 <div className="project-meta">
                   <span className="project-category">{project.category}</span>
                   <span className="project-tech text-accent">{project.tech}</span>
