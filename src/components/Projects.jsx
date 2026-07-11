@@ -7,34 +7,10 @@ const projects = [
   {
     title: 'DermaScanAI',
     category: 'Computer Vision & Deep Learning',
-    tech: 'CNN, Gradio, HuggingFace',
+    tech: 'Docker, FastAPI, HuggingFace',
     link: 'https://huggingface.co/spaces/adityaulil/DermaScan_AI',
     image: '/DermaScanAI.png',
-    description: 'Aplikasi pendeteksi penyakit kulit secara otomatis menggunakan kecerdasan buatan berbasis penglihatan komputer.'
-  },
-  {
-    title: 'Churn Analytics Dashboard',
-    category: 'Data Analytics & Machine Learning',
-    tech: 'Scikit-Learn, Pandas, Streamlit',
-    link: 'https://churn-analytic.streamlit.app/',
-    image: '/Churn_Analytics.png',
-    description: 'Dasbor interaktif untuk memprediksi pelanggan yang berpotensi berhenti berlangganan (churn) beserta analisis faktor penyebabnya.'
-  },
-  {
-    title: 'DexAssistant Chatbot',
-    category: 'Conversational AI',
-    tech: 'LLM, React, Vercel',
-    link: 'https://chat-bot-dax-assistant.vercel.app/',
-    image: '/Chatbot_DexAssistant.png',
-    description: 'Asisten chatbot cerdas yang dirancang khusus untuk berinteraksi dan membantu pengguna secara natural layaknya asisten virtual.'
-  },
-  {
-    title: 'Root Finding BEP',
-    category: 'Numerical Methods',
-    tech: 'Python, Streamlit, Math',
-    link: 'https://root-finding-bep.streamlit.app/',
-    image: '/Root_Finding_BEP.png',
-    description: 'Aplikasi interaktif untuk menghitung Titik Impas (Break Even Point) menggunakan metode pencarian akar matematika.'
+    description: 'Website segmentasi penyakit kulit dengan Adaptive Preprocessing+ CLAHE dan model CBAM ResUnet'
   },
   {
     title: 'Enterprise RAG Customer Support',
@@ -59,6 +35,30 @@ const projects = [
     link: 'https://multivariategoldforecasting.streamlit.app/',
     image: '/Multivariate Gold Price Forecaster.png',
     description: 'Sistem kecerdasan buatan untuk memprediksi pergerakan harga emas di masa depan berdasarkan berbagai faktor data historis.'
+  },
+  {
+    title: 'Churn Analytics Dashboard',
+    category: 'Data Analytics & Machine Learning',
+    tech: 'Scikit-Learn, Pandas, Streamlit',
+    link: 'https://churn-analytic.streamlit.app/',
+    image: '/Churn_Analytics.png',
+    description: 'Dasbor interaktif untuk memprediksi pelanggan yang berpotensi berhenti berlangganan (churn) beserta analisis faktor penyebabnya.'
+  },
+  {
+    title: 'DexAssistant Chatbot',
+    category: 'Conversational AI',
+    tech: 'LLM, React, Vercel',
+    link: 'https://chat-bot-dax-assistant.vercel.app/',
+    image: '/Chatbot_DexAssistant.png',
+    description: 'Asisten chatbot cerdas yang dirancang khusus untuk berinteraksi dan membantu pengguna secara natural layaknya asisten virtual.'
+  },
+  {
+    title: 'Root Finding BEP',
+    category: 'Numerical Methods',
+    tech: 'Python, Streamlit, Math',
+    link: 'https://root-finding-bep.streamlit.app/',
+    image: '/Root_Finding_BEP.png',
+    description: 'Aplikasi interaktif untuk menghitung Titik Impas (Break Even Point) menggunakan metode pencarian akar matematika.'
   },
   {
     title: 'TrainPulse HR Analytics Platform',
